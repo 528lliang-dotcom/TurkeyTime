@@ -1,13 +1,17 @@
 html, body {
     overflow: hidden;
-    background-color: aliceblue;
+    width: 100%;
+    height: 100%;
+    background:
+        radial-gradient(circle at 82% 18%, #fff8d5 0 5vmin, transparent 5.2vmin),
+        linear-gradient(to bottom, #dff4ff 0%, #f4fbff 70%, #d9edcf 70%, #bddda9 100%);
 }
 
-.Turkey {
-    --brown1:#753;
-    --brown2:#975;
-    --orange1:orange;
-    --orange2:darkorange;
+.Peacock {
+    --blue: #087eae;
+    --teal: #18a99b;
+    --suit: #123d57;
+    --orange1: #e6a52e;
     width: 80vmin;
     height: 80vmin;
     position: absolute;
@@ -16,14 +20,14 @@ html, body {
     transform: translate(-50%, -50%);
 }
 
-.Turkey div {
+.Peacock div {
     position: absolute;
     box-sizing: border-box;
 }
 
 .Body {
-    background: black;
-    color: black;
+    background: var(--suit);
+    color: var(--suit);
     width:40%;
     height:40%;
     border-radius: 50%;
@@ -38,30 +42,26 @@ html, body {
 
 .SuitPart {
     background: white;
-    top: 25%;
+    top: 14%;
     left: 50%;
     transform: translateX(-50%);
-    width: 20%;
-    height: 35%;
-    clip-path: polygon(0 0, 100% 0, 50% 100%);
+    width: 36%;
+    height: 72%;
+    clip-path: polygon(0 0, 100% 0, 100% 78%, 50% 100%, 0 78%);
 }
 
 .Tie {
-    background: black;
-    top: 25%;
-    left:50%;
+    background: #0b2738;
+    top: 18%;
+    left: 50%;
     transform: translateX(-50%);
-    width: 30%;
-    height: 40%;
+    width: 26%;
+    height: 60%;
     clip-path: polygon(0 0, 100% 0, 50% 20%, 100% 60%, 50% 100%, 0 60%, 50% 20%);
 }
 
-
-
-
-
 .Wing {
-    background: var(--brown2);
+    background: var(--suit);
     height: 30%;
     width: 20%;
     border-radius: 100% 0% 100% 5%;
@@ -73,7 +73,7 @@ html, body {
 }
 
 .Sleeve {
-    background: black;
+    background: var(--suit);
     width: 100%;
     height: 50%;
 }
@@ -90,10 +90,8 @@ html, body {
     top: 15%;
     left: 50%;
     border-radius: 50%;
-    background: var(--brown2);
+    background: var(--blue);
     transform: translate(-50%, 0);
-    clip-path: polygon(0% 20%, 100% 20%, 100% 500%, 0% 500%);
-
 }
 
 .Head::before {
@@ -104,7 +102,7 @@ html, body {
     width: 40%;
     top: 80%;
     left: 50%;
-    background: var(--brown2);
+    background: var(--blue);
     transform: translate(-50%, 0);
     border-radius: 0% 0% 100% 100% / 30%;
 }
@@ -128,16 +126,6 @@ html, body {
     border-bottom: 1.5vmin solid transparent;
     top: 60%;
     left: 50%;
-}
-
-.TheRed {
-    width: 2.5vmin;
-    height: 6vmin;
-    background: #d00;
-    border-radius: 100% / 100% 0 100% 100%;
-    top: 60%;
-    left: 50%;
-    transform: translate(-100%, 0);
 }
 
 .Leg {
@@ -174,45 +162,46 @@ html, body {
     transform: translate(-50%, 0) rotate(-30deg);
 }
 
-.HatBottom {
-    width: 35%;
-    height: 8%;
-    border-radius: 50%;
-    background: black;
-    top: 15%;
+.Crest {
+    width: 13%;
+    height: 12%;
+    top: 8%;
     left: 50%;
-    transform: translate(-50%, 0);
+    transform: translateX(-50%);
 }
 
-.HatTop {
-    width: 16%;
-    height: 20%;
-    background: black;
-    box-shadow: inset 0 -7vmin #fff3;
-    border-radius: 100% / 230% 230% 0% 0%;
-    top: 0;
-    left: 50%;
-    transform: translate(-50%, 0);
+.Crest div {
+    width: 30%;
+    height: 80%;
+    left: 35%;
+    bottom: 0;
+    border-radius: 50% 50% 20% 20%;
+    background: linear-gradient(var(--teal), #087e91);
+    transform-origin: 50% 100%;
 }
 
-.HatTop::before {
-    content: "";
-    display: block;
-    position: absolute;
-    width: 40%;
-    height: 2vmin;
-    border: 1vmin solid #772;
-    border-radius: 1vmin;
-    bottom: 3.25vmin;
-    left: 50%;
-    transform: translate(-50%, 0);
+.Crest div:nth-child(1) {
+    transform: rotate(-28deg);
+}
+
+.Crest div:nth-child(2) {
+    transform: translateY(-8%) scale(1.1);
+}
+
+.Crest div:nth-child(3) {
+    transform: rotate(28deg);
 }
 
 .Tail {
     width: 10%;
-    height: 40%;
-    background: var(--orange1);
-    border-radius: 100% / 30% 30% 170% 170%;
+    height: 43%;
+    background:
+        radial-gradient(ellipse at 50% 17%, #e6c65b 0 4%, transparent 5%),
+        radial-gradient(ellipse at 50% 20%, #20b9a2 0 10%, transparent 11%),
+        radial-gradient(ellipse at 50% 20%, #075587 0 17%, transparent 18%),
+        linear-gradient(90deg, #08764f, #20b9a2 50%, #08764f);
+    border: 0.35vmin solid #075c53;
+    border-radius: 50% 50% 12% 12% / 20% 20% 8% 8%;
     transform-origin: 50% 100%;
     top: 30%;
     left: 50%;
@@ -232,11 +221,11 @@ html, body {
 
 
 .Tail:nth-child(odd) {
-    background: var(--orange1);
+    filter: brightness(1.08);
 }
 
 .Tail:nth-child(even) {
-    background: var(--orange2);
+    filter: brightness(0.9);
 }
 
 .Tail:nth-child(1) {
